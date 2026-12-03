@@ -14,7 +14,7 @@ import { Heart, ArrowLeft, Crown, Sparkles, User, LogOut } from "lucide-react";
 const Favorites = () => {
   const { user, loading: authLoading, signOut } = useAuth();
   const { favorites, loading: favLoading } = useFavorites();
-  const { subscribed, getTierName, productId } = useSubscription();
+  const { subscribed, productId } = useSubscription();
   const navigate = useNavigate();
   usePageTitle("My Favorites");
 
@@ -101,14 +101,6 @@ const Favorites = () => {
                 <ArrowLeft className="w-4 h-4" />
                 Back
               </Button>
-              <Button
-                variant="ghost"
-                onClick={() => navigate("/pricing")}
-                className="gap-2"
-              >
-                <Crown className="w-4 h-4" />
-                Pricing
-              </Button>
               {user && (
                 <>
                   <Button
@@ -133,21 +125,6 @@ const Favorites = () => {
             <div className="flex items-center gap-3">
               <Heart className="w-6 h-6 text-primary fill-primary" />
               <h1 className="text-2xl font-bold text-foreground">My Favorites</h1>
-              {subscribed && getTierName() && (
-                <Badge 
-                  variant="secondary" 
-                  className="gap-1 bg-primary/10 text-primary border-primary/20 hover:bg-primary/20"
-                  onClick={() => navigate("/pricing")}
-                  style={{ cursor: "pointer" }}
-                >
-                  {getTierName() === "Premium" ? (
-                    <Crown className="w-3 h-3" />
-                  ) : (
-                    <Sparkles className="w-3 h-3" />
-                  )}
-                  {getTierName()}
-                </Badge>
-              )}
             </div>
             <div className="w-32" /> {/* Spacer for centering */}
           </div>

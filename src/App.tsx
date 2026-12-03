@@ -5,7 +5,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import PWAInstallBanner from "@/components/PWAInstallBanner";
 import { BottomNav } from "@/components/BottomNav";
 import { Analytics } from "@vercel/analytics/react";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { ThemeProvider } from "next-themes";
 import { AuthProvider } from "./hooks/useAuth";
 import { SubscriptionProvider } from "./hooks/useSubscription";
@@ -14,7 +14,6 @@ import Recipes from "./pages/Recipes";
 import RecipeDetail from "./pages/RecipeDetail";
 import Auth from "./pages/Auth";
 import Favorites from "./pages/Favorites";
-import Pricing from "./pages/Pricing";
 import Profile from "./pages/Profile";
 import MealPlanner from "./pages/MealPlanner";
 import ShoppingList from "./pages/ShoppingList";
@@ -45,7 +44,8 @@ const App = () => (
             <Route path="/recipe/:id" element={<RecipeDetail />} />
             <Route path="/auth" element={<Auth />} />
             <Route path="/favorites" element={<Favorites />} />
-            <Route path="/pricing" element={<Pricing />} />
+            {/* Pricing removed — the app is free. Redirect any old links home. */}
+            <Route path="/pricing" element={<Navigate to="/" replace />} />
             <Route path="/profile" element={<Profile />} />
             <Route path="/meal-planner" element={<MealPlanner />} />
             <Route path="/shopping-list" element={<ShoppingList />} />

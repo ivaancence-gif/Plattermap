@@ -43,7 +43,7 @@ const Index = () => {
   const [searchQuery, setSearchQuery] = useState("");
   const navigate = useNavigate();
   const { user, signOut } = useAuth();
-  const { subscribed, getTierName, productId } = useSubscription();
+  const { subscribed, productId } = useSubscription();
 
   const isProUser = subscribed && productId === TIERS.pro.product_id;
 
@@ -69,32 +69,9 @@ const Index = () => {
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-3">
               <img src={logoImage} alt="PlatterMap" className="h-10 cursor-pointer" onClick={() => navigate("/")} />
-              {subscribed && getTierName() && (
-                <Badge 
-                  variant="secondary" 
-                  className="gap-1 bg-primary/10 text-primary border-primary/20 hover:bg-primary/20"
-                  onClick={() => navigate("/pricing")}
-                  style={{ cursor: "pointer" }}
-                >
-                  {getTierName() === "Premium" ? (
-                    <Crown className="w-3 h-3" />
-                  ) : (
-                    <Sparkles className="w-3 h-3" />
-                  )}
-                  {getTierName()}
-                </Badge>
-              )}
             </div>
             <div className="flex items-center gap-2">
               <ThemeToggle />
-              <Button
-                variant="ghost"
-                onClick={() => navigate("/pricing")}
-                className="gap-2"
-              >
-                <Crown className="w-4 h-4" />
-                Pricing
-              </Button>
               {user ? (
                 <>
                   {isProUser && (
