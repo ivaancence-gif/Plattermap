@@ -13,7 +13,7 @@ export const internationalRecipes: Recipe[] = [
     servings: 4,
     difficulty: "Medium",
     description: "Creamy saffron risotto from Milan, rich and aromatic.",
-    dietaryTags: ["Vegetarian", "Gluten-Free"],
+    dietaryTags: ["Gluten-Free"],
     ingredients: ["Arborio rice", "Saffron threads", "White wine", "Parmesan", "Butter", "Onion", "Chicken broth"],
     instructions: [
       "Toast saffron threads and soak in warm broth.",
@@ -84,7 +84,7 @@ export const internationalRecipes: Recipe[] = [
     servings: 6,
     difficulty: "Medium",
     description: "Roasted poblano peppers stuffed with cheese.",
-    dietaryTags: ["Vegetarian", "Gluten-Free"],
+    dietaryTags: ["Vegetarian"],
     ingredients: ["Poblano peppers", "Queso fresco", "Eggs", "Flour", "Tomato sauce", "Onion", "Garlic"],
     instructions: [
       "Char peppers over flame until blackened.",
@@ -269,7 +269,7 @@ export const internationalRecipes: Recipe[] = [
     servings: 4,
     difficulty: "Easy",
     description: "Traditional Japanese soup with tofu and seaweed.",
-    dietaryTags: ["Vegan", "Gluten-Free"],
+    dietaryTags: [],
     ingredients: ["Miso paste", "Dashi", "Tofu", "Wakame seaweed", "Green onions"],
     instructions: [
       "Heat dashi broth until simmering.",
@@ -413,7 +413,7 @@ export const internationalRecipes: Recipe[] = [
     servings: 4,
     difficulty: "Easy",
     description: "Spicy Sichuan tofu dish with ground pork.",
-    dietaryTags: ["Gluten-Free"],
+    dietaryTags: [],
     ingredients: ["Soft tofu", "Ground pork", "Doubanjiang", "Sichuan peppercorns", "Garlic", "Ginger", "Green onions"],
     instructions: [
       "Cut tofu into cubes.",
@@ -509,7 +509,7 @@ export const internationalRecipes: Recipe[] = [
     servings: 4,
     difficulty: "Medium",
     description: "Mixed rice bowl with vegetables, egg, and gochujang.",
-    dietaryTags: ["Gluten-Free"],
+    dietaryTags: [],
     ingredients: ["Rice", "Beef", "Spinach", "Bean sprouts", "Carrots", "Mushrooms", "Egg", "Gochujang", "Sesame oil"],
     instructions: [
       "Cook rice and keep warm.",
@@ -532,7 +532,7 @@ export const internationalRecipes: Recipe[] = [
     servings: 16,
     difficulty: "Medium",
     description: "Fermented spicy cabbage, Korean staple.",
-    dietaryTags: ["Vegan", "Gluten-Free"],
+    dietaryTags: [],
     ingredients: ["Napa cabbage", "Korean chili flakes", "Fish sauce (or soy)", "Garlic", "Ginger", "Sugar", "Green onions"],
     instructions: [
       "Salt cabbage and let sit 2 hours.",
@@ -628,7 +628,7 @@ export const internationalRecipes: Recipe[] = [
     servings: 6,
     difficulty: "Easy",
     description: "Cold tomato soup, refreshing and healthy.",
-    dietaryTags: ["Vegan", "Gluten-Free"],
+    dietaryTags: ["Vegan"],
     ingredients: ["Tomatoes", "Cucumber", "Bell pepper", "Onion", "Garlic", "Olive oil", "Sherry vinegar", "Bread (optional)"],
     instructions: [
       "Roughly chop all vegetables.",

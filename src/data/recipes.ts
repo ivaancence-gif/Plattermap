@@ -78,7 +78,7 @@ export const recipes: Recipe[] = [
     servings: 6,
     difficulty: "Easy",
     description: "Classic Mexican street tacos with seasoned beef and fresh toppings.",
-    dietaryTags: ["Gluten-Free"],
+    dietaryTags: [],
     ingredients: ["1 lb ground beef", "Taco seasoning", "12 corn tortillas", "Lettuce, tomatoes, cheese", "Sour cream", "Salsa", "Lime wedges"],
     instructions: [
       "Brown ground beef in a large skillet over medium-high heat.",
@@ -100,7 +100,7 @@ export const recipes: Recipe[] = [
     servings: 4,
     difficulty: "Easy",
     description: "Quick and healthy Asian-inspired chicken with colorful vegetables.",
-    dietaryTags: ["Gluten-Free"],
+    dietaryTags: [],
     ingredients: ["500g chicken breast, sliced", "Mixed vegetables (broccoli, peppers, carrots)", "Soy sauce", "Ginger, garlic", "Sesame oil", "Rice for serving"],
     instructions: [
       "Heat sesame oil in a wok or large pan over high heat.",
@@ -145,7 +145,7 @@ export const recipes: Recipe[] = [
     servings: 4,
     difficulty: "Easy",
     description: "Glazed salmon with sweet and savory teriyaki sauce.",
-    dietaryTags: ["Gluten-Free"],
+    dietaryTags: [],
     ingredients: ["4 salmon fillets", "Teriyaki sauce", "Honey", "Garlic", "Sesame seeds", "Green onions"],
     instructions: [
       "Mix teriyaki sauce with honey and minced garlic.",
@@ -234,7 +234,7 @@ export const recipes: Recipe[] = [
     servings: 4,
     difficulty: "Hard",
     description: "Slow-cooked pork ribs with smoky BBQ glaze.",
-    dietaryTags: ["Gluten-Free"],
+    dietaryTags: [],
     ingredients: ["2 racks pork ribs", "BBQ rub", "BBQ sauce", "Apple cider vinegar", "Brown sugar"],
     instructions: [
       "Remove membrane from ribs and apply dry rub.",
@@ -257,7 +257,7 @@ export const recipes: Recipe[] = [
     servings: 4,
     difficulty: "Hard",
     description: "Homemade sushi with fresh fish and vegetables.",
-    dietaryTags: ["Gluten-Free"],
+    dietaryTags: [],
     ingredients: ["Sushi rice", "Nori sheets", "Fresh salmon or tuna", "Cucumber", "Avocado", "Rice vinegar", "Soy sauce", "Wasabi"],
     instructions: [
       "Cook sushi rice and season with rice vinegar.",
@@ -282,7 +282,7 @@ export const recipes: Recipe[] = [
     servings: 2,
     difficulty: "Easy",
     description: "Crisp mixed greens with colorful vegetables and a tangy vinaigrette.",
-    dietaryTags: ["Vegetarian", "Vegan", "Gluten-Free"],
+    dietaryTags: ["Vegetarian", "Gluten-Free"],
     ingredients: [
       "4 cups mixed salad greens",
       "1 cucumber, sliced",
@@ -321,7 +321,7 @@ export const recipes: Recipe[] = [
     servings: 4,
     difficulty: "Easy",
     description: "Classic Caesar with crispy romaine, croutons, and creamy dressing.",
-    dietaryTags: ["Vegetarian"],
+    dietaryTags: [],
     ingredients: ["Romaine lettuce", "Parmesan cheese", "Croutons", "Caesar dressing", "Lemon", "Black pepper"],
     instructions: [
       "Tear romaine into bite-sized pieces.",
@@ -634,7 +634,7 @@ export const recipes: Recipe[] = [
     servings: 2,
     difficulty: "Easy",
     description: "Rich and creamy hot chocolate with marshmallows.",
-    dietaryTags: ["Vegetarian", "Gluten-Free"],
+    dietaryTags: ["Gluten-Free"],
     ingredients: ["Milk", "Dark chocolate", "Cocoa powder", "Sugar", "Vanilla", "Marshmallows", "Whipped cream"],
     instructions: [
       "Heat milk in saucepan over medium heat.",
@@ -729,7 +729,7 @@ export const recipes: Recipe[] = [
     servings: 4,
     difficulty: "Medium",
     description: "Rich caramelized onion soup with cheese-topped croutons.",
-    dietaryTags: ["Vegetarian"],
+    dietaryTags: [],
     ingredients: ["5 large onions", "Butter", "Beef broth", "White wine", "Thyme", "French bread", "Gruyere cheese"],
     instructions: [
       "Thinly slice onions.",
@@ -886,7 +886,7 @@ export const recipes: Recipe[] = [
     servings: 2,
     difficulty: "Easy",
     description: "Nutritious Brazilian breakfast bowl with frozen açaí and toppings.",
-    dietaryTags: ["Vegan", "Gluten-Free"],
+    dietaryTags: [],
     ingredients: ["Acai packets", "Banana", "Berries", "Granola", "Honey", "Coconut flakes", "Almond butter"],
     instructions: [
       "Blend frozen açaí with banana and a splash of juice.",
