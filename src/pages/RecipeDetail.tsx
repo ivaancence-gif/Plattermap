@@ -2,6 +2,7 @@ import { useParams, useNavigate } from "react-router-dom";
 import { useRecipes } from "@/hooks/useRecipes";
 import { Footer } from "@/components/Footer";
 import { usePageTitle } from "@/hooks/usePageTitle";
+import { recipeSeo } from "@/data/recipeSeo";
 import { useRecipeJsonLd } from "@/hooks/useRecipeJsonLd";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -20,7 +21,7 @@ const RecipeDetail = () => {
   const navigate = useNavigate();
   const { recipes: allRecipes } = useRecipes();
   const recipe = allRecipes.find((r) => r.id === id);
-  usePageTitle(recipe?.title);
+  usePageTitle((recipe && recipeSeo[recipe.id]?.title) ?? recipe?.title);
   useRecipeJsonLd(recipe);
 
   if (!recipe) {

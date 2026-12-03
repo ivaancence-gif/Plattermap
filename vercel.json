@@ -5,7 +5,11 @@
       "has": [{ "type": "host", "value": "www.plattermap.app" }],
       "destination": "https://plattermap.app/$1",
       "permanent": true
-    }
+    },
+    { "source": "/pricing", "destination": "/", "permanent": true }
+  ],
+  "headers": [
+    { "source": "/favorites", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] }
   ],
   "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
 }

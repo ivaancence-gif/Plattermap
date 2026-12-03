@@ -37,7 +37,7 @@ const imageBasenamePlugin = {
 
 const result = await build({
   stdin: {
-    contents: `import { recipes } from "./src/data/recipes"; globalThis.__RECIPES__ = recipes;`,
+    contents: `import { recipes } from "./src/data/recipes"; import { recipeSeo } from "./src/data/recipeSeo"; globalThis.__RECIPES__ = recipes; globalThis.__SEO__ = recipeSeo;`,
     resolveDir: root,
     loader: "ts",
   },
@@ -49,6 +49,7 @@ const result = await build({
 });
 await import(`data:text/javascript;base64,${Buffer.from(result.outputFiles[0].text).toString("base64")}`);
 const recipes = globalThis.__RECIPES__;
+const seo = globalThis.__SEO__;
 
 // --- Copy recipe source images to a stable public path for og:image / JSON-LD ---
 const srcImgDir = path.join(root, "src", "assets", "recipes");
@@ -149,11 +150,13 @@ let recipeCount = 0;
 for (const recipe of recipes) {
   const url = `${SITE}/recipe/${recipe.id}`;
   const img = imageUrl(recipe);
+  const title = `${seo[recipe.id]?.title ?? recipe.title} | PlatterMap`;
+  const description = seo[recipe.id]?.description ?? recipe.description;
   let html = template;
-  html = setTitle(html, `${recipe.title} | PlatterMap`);
-  html = setDescription(html, recipe.description);
-  html = setMeta(html, "property", "og:title", `${recipe.title} | PlatterMap`);
-  html = setMeta(html, "property", "og:description", recipe.description);
+  html = setTitle(html, title);
+  html = setDescription(html, description);
+  html = setMeta(html, "property", "og:title", title);
+  html = setMeta(html, "property", "og:description", description);
   html = setMeta(html, "property", "og:image", img);
   html = setMeta(html, "property", "og:url", url);
   html = setMeta(html, "property", "og:type", "article");
@@ -174,11 +177,6 @@ const staticPages = [
     path: "/recipes",
     title: "Browse Recipes | PlatterMap",
     desc: "Browse PlatterMap's full collection of recipes — meals, desserts, drinks, soups, salads and breakfast — with ingredients, step-by-step instructions and nutrition facts.",
-  },
-  {
-    path: "/pricing",
-    title: "Pricing | PlatterMap",
-    desc: "PlatterMap is free to use. See what's included and the optional PlatterMap Plus plan.",
   },
   {
     path: "/blog",
