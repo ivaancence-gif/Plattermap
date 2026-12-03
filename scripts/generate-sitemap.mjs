@@ -32,7 +32,7 @@ const result = await build({
 await import(`data:text/javascript;base64,${Buffer.from(result.outputFiles[0].text).toString("base64")}`);
 const recipes = globalThis.__RECIPES__;
 
-const staticPaths = ["/", "/recipes", "/pricing", "/privacy", "/terms", "/blog"];
+const staticPaths = ["/", "/recipes", "/privacy", "/terms", "/blog"];
 
 // Blog posts: read slugs from markdown files (skip published: false drafts)
 const blogDir = path.join(root, "src", "content", "blog");
