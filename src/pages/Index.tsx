@@ -164,7 +164,7 @@ const Index = () => {
               value={searchQuery}
               onChange={setSearchQuery}
               onSubmit={goToSearch}
-              placeholder="Search by name, ingredient, or cuisine…"
+              placeholder="Search recipes or ingredients…"
             />
             <Button
               size="lg"

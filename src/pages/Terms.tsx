@@ -53,11 +53,10 @@ const Terms = () => {
             </p>
           </section>
           <section>
-            <h2 className="text-xl font-semibold mb-2">5. Subscriptions</h2>
+            <h2 className="text-xl font-semibold mb-2">5. Pricing</h2>
             <p className="text-muted-foreground">
-              Some features may require a paid subscription. Prices and included features are shown
-              on the pricing page before purchase. Subscriptions renew automatically until
-              cancelled.
+              PlatterMap is currently free. If paid features are introduced, their prices and terms
+              will be shown before any purchase.
             </p>
           </section>
           <section>
