@@ -3,6 +3,7 @@ import { useNavigate } from "react-router-dom";
 import { SearchBar } from "@/components/SearchBar";
 import { CategoryCard } from "@/components/CategoryCard";
 import { RecipeCard } from "@/components/RecipeCard";
+import { SpinThePlate } from "@/components/SpinThePlate";
 import { useRecipes, getCategories } from "@/hooks/useRecipes";
 import { matchesSearch } from "@/lib/recipeFilters";
 import { Footer } from "@/components/Footer";
@@ -176,6 +177,8 @@ const Index = () => {
           </div>
         </div>
       </section>
+
+      <SpinThePlate recipes={recipes} />
 
       {/* Categories Section */}
       <section className="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
