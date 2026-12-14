@@ -31,7 +31,7 @@ const Blog = () => {
             <Link key={post.slug} to={`/blog/${post.slug}`} className="block">
               <Card className="transition-all duration-300 hover:shadow-lg hover:-translate-y-0.5">
                 <CardContent className="pt-6">
-                  <div className="flex items-center gap-3 text-sm text-muted-foreground mb-2">
+                  <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-muted-foreground mb-2">
                     <span className="flex items-center gap-1">
                       <CalendarDays className="w-4 h-4" />
                       {new Date(post.date).toLocaleDateString("en-US", {

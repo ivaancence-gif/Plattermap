@@ -177,7 +177,7 @@ const Recipes = () => {
             <SearchBar
               value={searchInput}
               onChange={setSearchInput}
-              placeholder="Search by name, ingredient, or cuisine…"
+              placeholder="Search recipes or ingredients…"
             />
             <SortSelect value={sort} onChange={setSort} />
           </div>

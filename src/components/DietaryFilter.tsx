@@ -12,9 +12,7 @@ const allDietaryTags: DietaryTag[] = [
   "Vegetarian",
   "Vegan", 
   "Gluten-Free",
-  "Dairy-Free",
-  "Keto",
-  "Paleo"
+  "Keto"
 ];
 
 export const DietaryFilter = ({ selectedTags, onToggleTag }: DietaryFilterProps) => {
