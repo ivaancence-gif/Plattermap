@@ -804,7 +804,7 @@ export const recipes: Recipe[] = [
     ingredients: [
       "4 slices whole grain bread",
       "2 ripe avocados",
-      "2 eggs",
+      "4 eggs",
       "1 tbsp lemon juice",
       "Red pepper flakes",
       "Salt and pepper",
